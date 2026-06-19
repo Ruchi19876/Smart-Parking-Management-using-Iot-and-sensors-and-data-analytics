@@ -1,0 +1,2 @@
+# Smart-Parking-Management-using-Iot-and-sensors-and-data-analytics
+Smart Parking Management System is a web-based application that helps users find, reserve, and manage parking spaces efficiently. Built using Python, HTML, CSS, JavaScript, and SQLite, it provides real-time parking availability, booking management, user authentication, and data analytics to reduce parking congestion and improve parking utilization.
